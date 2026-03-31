@@ -8,3 +8,5 @@ Autonomous Navigation Robot
 🏥 Multi-Sector: Optimized for Medical, Industrial, and Hospitality deployments.
 
 🛠️ Stack: Python/C++, ROS2, LiDAR Point-Cloud processing.
+
+use this link to setup LIDAR in ros2 - https://github.com/Slamtec/sllidar_ros2.git
